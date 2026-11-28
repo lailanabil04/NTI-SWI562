@@ -1,0 +1,407 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #101116;
+    color: #c4cbd3;
+}
+
+
+/* =================================
+   HEADER
+================================= */
+
+.header {
+    background-color: #064b37;
+    min-height: 88px;
+    padding: 18px 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+
+/* LOGO */
+
+.logo {
+    color: white;
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: -2px;
+}
+
+
+/* NAVIGATION */
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.navigation a:hover {
+    color: #44bd94;
+}
+
+
+/* SEARCH BAR */
+
+.search {
+    display: flex;
+    align-items: center;
+    background-color: #101116;
+    border: 1px solid #c4cbd3;
+    border-radius: 5px;
+    padding: 10px;
+    min-width: 230px;
+}
+
+.search input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+    font-size: 16px;
+}
+
+.search input::placeholder {
+    color: #c4cbd3;
+}
+
+.search span {
+    color: #44bd94;
+    font-size: 28px;
+}
+
+
+/* THEME ICON */
+
+.theme-icon {
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+    min-height: 430px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 50px 20px;
+
+    border-bottom: 1px solid #c4cbd3;
+}
+
+.hero h1 {
+    font-size: 38px;
+    font-weight: normal;
+    line-height: 1.35;
+    margin-bottom: 45px;
+    max-width: 900px;
+}
+
+
+/* HERO BUTTON */
+
+.hero-button {
+    display: inline-block;
+    background-color: #42b88e;
+    color: #071c17;
+
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+
+    padding: 23px 55px;
+    border-radius: 5px;
+}
+
+.hero-button:hover {
+    background-color: #58d0a5;
+}
+
+
+/* =================================
+   MAIN CONTENT
+================================= */
+
+.main-content {
+    display: grid;
+
+    grid-template-columns: 2fr 1.1fr;
+
+    min-height: 400px;
+}
+
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+.about {
+    padding: 40px 7%;
+}
+
+.about h2 {
+    font-size: 34px;
+    font-weight: normal;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+.about > p {
+    font-size: 19px;
+    line-height: 1.65;
+    margin-bottom: 75px;
+}
+
+
+/* FEATURES */
+
+.feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+    margin-bottom: 45px;
+}
+
+.feature-icon {
+    background-color: #19a978;
+    color: #071c17;
+
+    width: 85px;
+    height: 85px;
+    min-width: 85px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 38px;
+}
+
+.feature-text h3 {
+    font-size: 20px;
+    font-weight: normal;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.feature-text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   RIGHT SIDEBAR
+================================= */
+
+.sidebar {
+    background-color: #191d28;
+    padding: 42px 9%;
+}
+
+
+/* DOWNLOAD BUTTON */
+
+.download-button {
+    display: block;
+    background-color: #42b88e;
+    color: #071c17;
+
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+
+    padding: 22px 12px;
+    border-radius: 5px;
+}
+
+.download-button:hover {
+    background-color: #58d0a5;
+}
+
+
+/* DOCUMENTATION LINK */
+
+.documentation-link {
+    display: block;
+    color: #83d2b5;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+
+    margin-top: 18px;
+}
+
+
+/* SUPPORT SECTION */
+
+.support {
+    margin-top: 26px;
+}
+
+.support h3 {
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 16px;
+}
+
+.divider {
+    height: 1px;
+    background-color: #c4cbd3;
+    width: 100%;
+}
+
+
+/* DONATION */
+
+.donation {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.heart {
+    font-size: 55px;
+}
+
+.donation p {
+    color: #83d2b5;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-top: 0;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1200px) {
+
+    .header {
+        flex-wrap: wrap;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .header {
+        justify-content: center;
+    }
+
+    .navigation {
+        justify-content: center;
+    }
+
+    .search {
+        min-width: 200px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        padding: 35px 7%;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .logo {
+        font-size: 32px;
+    }
+
+    .navigation {
+        gap: 12px;
+    }
+
+    .navigation a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .hero-button {
+        padding: 18px 25px;
+        font-size: 15px;
+    }
+
+    .about {
+        padding: 30px 6%;
+    }
+
+    .about h2 {
+        font-size: 28px;
+    }
+
+    .about > p {
+        font-size: 16px;
+    }
+
+    .feature {
+        gap: 18px;
+    }
+
+    .feature-icon {
+        width: 60px;
+        height: 60px;
+        min-width: 60px;
+        font-size: 28px;
+    }
+
+    .feature-text p {
+        font-size: 15px;
+    }
+
+}
